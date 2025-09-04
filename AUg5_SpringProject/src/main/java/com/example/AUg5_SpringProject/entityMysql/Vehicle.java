@@ -10,7 +10,11 @@ import lombok.NoArgsConstructor;
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
-public class Vehicle {
+public class
+
+
+
+Vehicle {
 
     @Id
     @SequenceGenerator(name = "vehical_seq", allocationSize = 50)

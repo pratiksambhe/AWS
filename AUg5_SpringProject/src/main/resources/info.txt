@@ -21,3 +21,9 @@ Things covered
 19.OCR: add ocr dependency and download tessract extentation, for pdf file add pdf dependency.
         webp: add two dependencies core&imageIo
         pdf/Excel: create and read
+20.Email:config of ThreadPoolTaskExecutor, and service,application yml
+        hide password using config.properties and gitignore
+21. Design Pattern
+22. types of configuration
+23.bean life cycle
+24. Schedular :we also need to use @EnableScheduling over main class

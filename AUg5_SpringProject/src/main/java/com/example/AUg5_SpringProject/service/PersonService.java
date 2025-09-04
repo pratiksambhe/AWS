@@ -16,6 +16,7 @@ public class PersonService {
 
     //add Person
     public Person addPerson(Person person){
+        String query="Select * from Person where id=";
         if(person.getId()!=null){
             throw new InvalidDataException();
         }
