@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: EC2Demo
+server:
+  port: 8090

@@ -1,0 +1,5 @@
+
+aws:
+  region:
+    static: us-east-1
+  bucket: demo242003

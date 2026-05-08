@@ -1,0 +1,15 @@
+server:
+  port: 8092
+spring:
+  application:
+    name: RDS
+  datasource:
+    url: ${jdbc:mysql://database-1.cu1w2q46y2iq.us-east-1.rds.amazonaws.com/test}
+    username: admin
+    password: sarasu10
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+

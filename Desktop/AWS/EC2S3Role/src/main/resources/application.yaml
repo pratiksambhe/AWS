@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: EC2S3Role
+  profiles:
+    active: dev
+server:
+  port: 8091
+
